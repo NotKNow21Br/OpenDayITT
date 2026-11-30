@@ -128,12 +128,22 @@ code {
 .brand-badge {
   display: grid;
   place-items: center;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
+  padding: 3px;
   border-radius: 11px;
-  background: linear-gradient(135deg, var(--blue), var(--purple));
-  color: #fff;
+  background: #ffffff;
+  overflow: hidden;
   flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 7px;
 }
 
 .brand-text {
@@ -636,118 +646,99 @@ code {
 }
 
 /* ==========================================================================
-   Quiz
+   Prossimi Open Day
    ========================================================================== */
-.quiz-wrapper {
-  max-width: 780px;
-  margin: 0 auto;
+.openday-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
 }
 
-.quiz-header {
-  text-align: center;
-  margin-bottom: 28px;
-}
-
-.quiz-header h2 {
-  font-size: clamp(1.65rem, 3vw, 2.2rem);
-  margin-bottom: 10px;
-}
-
-.quiz-header p {
-  color: var(--text-muted);
-  margin: 0;
-}
-
-.quiz-box {
+.openday-card {
   background: var(--bg-dark);
   color: #fff;
-  border-radius: 20px;
-  padding: 32px;
+  border-radius: var(--radius);
+  padding: 28px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
   box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
 }
 
-.quiz-progress {
-  height: 8px;
-  background: rgba(255, 255, 255, 0.12);
-  border-radius: 999px;
-  overflow: hidden;
-  margin-bottom: 24px;
-}
-
-.quiz-progress-bar {
-  height: 100%;
-  width: 25%;
-  background: linear-gradient(90deg, var(--blue-bright), var(--purple-bright));
-  border-radius: 999px;
-  transition: width 0.3s ease;
-}
-
-.quiz-step-label {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  color: var(--blue-bright);
-  margin-bottom: 8px;
-}
-
-.quiz-question {
-  font-size: 1.3rem;
-  margin-bottom: 20px;
-}
-
-.quiz-options {
-  display: grid;
-  gap: 12px;
-}
-
-.quiz-option {
-  text-align: left;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(148, 163, 184, 0.24);
-  color: #f8fafc;
-  padding: 15px 18px;
-  border-radius: 12px;
-  font-size: 0.98rem;
-  cursor: pointer;
-  transition: background 0.2s, border-color 0.2s, transform 0.15s;
-}
-
-.quiz-option:hover {
-  background: rgba(56, 189, 248, 0.15);
-  border-color: var(--blue-bright);
-  transform: translateX(4px);
-}
-
-.quiz-result-box {
-  text-align: center;
-}
-
-.quiz-result-badge {
-  display: inline-block;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(34, 197, 94, 0.18);
-  color: #4ade80;
-  font-weight: 700;
-  font-size: 0.85rem;
-  margin-bottom: 14px;
-}
-
-.quiz-result-box h3 {
-  font-size: 1.7rem;
-  margin-bottom: 12px;
-}
-
-.quiz-result-box p {
-  color: #cbd5e1;
-  max-width: 56ch;
-  margin: 0 auto 22px;
-}
-
-.quiz-result-actions {
+.openday-card-top {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.openday-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: rgba(56, 189, 248, 0.16);
+  color: var(--blue-bright);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.openday-time {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.openday-card h3 {
+  font-size: 1.65rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.openday-desc {
+  color: #cbd5e1;
+  margin: 0 0 18px;
+}
+
+.openday-highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.openday-highlights li {
+  position: relative;
+  padding-left: 24px;
+  color: #e2e8f0;
+  font-size: 0.94rem;
+}
+
+.openday-highlights li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--blue-bright);
+  font-weight: 700;
+}
+
+.openday-note {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 24px auto 0;
+  max-width: 720px;
 }
 
 /* ==========================================================================
@@ -1198,6 +1189,12 @@ tfoot th {
   gap: 16px;
 }
 
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
 .footer-inner p {
   margin: 4px 0 0;
   font-size: 0.88rem;
@@ -1221,6 +1218,7 @@ tfoot th {
    ========================================================================== */
 @media (max-width: 960px) {
   .hero-grid,
+  .openday-grid,
   .tracks-grid,
   .riforma-grid,
   .projects-layout,
