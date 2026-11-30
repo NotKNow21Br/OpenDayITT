@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Day — Istituto Tecnico Tecnologico | I.I.S. Ernesto Balducci</title>
+  <meta name="description" content="Presentazione Open Day per le Scuole Medie: Istituto Tecnico Tecnologico (Elettronica e Robotica / Informatica e Robotica) — I.I.S. Ernesto Balducci, Pontassieve (FI)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#cos-e">Vai al contenuto principale</a>
+
+  <!-- Navbar -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Torna in cima">
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+            <rect x="3" y="3" width="30" height="30" rx="8" stroke="currentColor" stroke-width="2.2"/>
+            <circle cx="13" cy="15" r="2.5" fill="currentColor"/>
+            <circle cx="23" cy="15" r="2.5" fill="currentColor"/>
+            <path d="M12 23h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M18 3v4M18 29v4M3 18h4M29 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>I.I.S. "E. Balducci"</strong>
+          <small>Tecnico Tecnologico · Pontassieve</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Apri menu di navigazione">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Menu principale">
+        <a href="#cos-e">Perché Sceglierlo</a>
+        <a href="#indirizzi">I 2 Indirizzi</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#riforma">Riforma</a>
+        <a href="#progetti">Lab &amp; Astro Pi</a>
+        <a href="#quadri-orari">Materie &amp; Orari</a>
+        <a href="#iscrizioni" class="nav-cta">Iscrizioni &amp; Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-row">
+            <span class="pill pill-accent">Open Day · Scuola Media</span>
+            <span class="pill pill-outline">Specializzazione Robotica</span>
+          </div>
+          <h1>
+            Costruisci robot, stampa in 3D e manda il tuo codice <span class="gradient-text">nello spazio</span>.
+          </h1>
+          <p class="hero-lead">
+            Benvenuti all'<strong>Istituto Tecnico Tecnologico "Ernesto Balducci"</strong> di Pontassieve.
+            Due percorsi moderni, tantissimo laboratorio e le chiavi per entrare subito nel mondo del lavoro o all'Università.
+          </p>
+          <div class="hero-actions">
+            <a href="#indirizzi" class="btn btn-primary">Scopri i 2 Indirizzi</a>
+            <a href="#quiz" class="btn btn-secondary">Fai il Mini-Quiz</a>
+          </div>
+          <div class="hero-stats" aria-label="Punti di forza in sintesi">
+            <div class="stat-item">
+              <strong>2 Indirizzi</strong>
+              <span>Elettronica o Informatica con Robotica</span>
+            </div>
+            <div class="stat-item">
+              <strong>FABLAB</strong>
+              <span>Stampanti 3D &amp; Taglio Laser</span>
+            </div>
+            <div class="stat-item">
+              <strong>Astro Pi</strong>
+              <span>Esperimenti Python sulla ISS</span>
+            </div>
+            <div class="stat-item">
+              <strong>150 Ore</strong>
+              <span>Stage &amp; Formazione Scuola-Lavoro</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="tech-card-showcase">
+            <div class="showcase-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="showcase-title">balducci_lab.py — Robotica &amp; Sensori</span>
+            </div>
+            <div class="showcase-body">
+              <svg class="hero-svg" viewBox="0 0 420 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Background circuit lines -->
+                <path d="M25 60 H95 L120 85 H170" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+                <path d="M395 75 H315 L290 100 H250" stroke="#a855f7" stroke-opacity="0.4" stroke-width="2"/>
+                <path d="M40 245 H115 L145 215 H180" stroke="#22c55e" stroke-opacity="0.35" stroke-width="2"/>
+                <path d="M385 245 H305 L275 215 H240" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+                <circle cx="25" cy="60" r="4" fill="#38bdf8"/>
+                <circle cx="395" cy="75" r="4" fill="#a855f7"/>
+                <circle cx="40" cy="245" r="4" fill="#22c55e"/>
+                <circle cx="385" cy="245" r="4" fill="#38bdf8"/>
+
+                <!-- Central Robot / Microcontroller Hub -->
+                <rect x="135" y="65" width="150" height="175" rx="22" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5"/>
+                <rect x="155" y="88" width="110" height="62" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+                <!-- Eyes / LED Matrix -->
+                <circle cx="185" cy="119" r="10" fill="#38bdf8"/>
+                <circle cx="235" cy="119" r="10" fill="#38bdf8"/>
+                <circle cx="188" cy="116" r="3" fill="#ffffff"/>
+                <circle cx="238" cy="116" r="3" fill="#ffffff"/>
+
+                <!-- Pins -->
+                <rect x="121" y="95" width="14" height="8" rx="3" fill="#94a3b8"/>
+                <rect x="121" y="120" width="14" height="8" rx="3" fill="#94a3b8"/>
+                <rect x="121" y="145" width="14" height="8" rx="3" fill="#94a3b8"/>
+                <rect x="121" y="170" width="14" height="8" rx="3" fill="#94a3b8"/>
+                <rect x="285" y="95" width="14" height="8" rx="3" fill="#94a3b8"/>
+                <rect x="285" y="120" width="14" height="8" rx="3" fill="#94a3b8"/>
+                <rect x="285" y="145" width="14" height="8" rx="3" fill="#94a3b8"/>
+                <rect x="285" y="170" width="14" height="8" rx="3" fill="#94a3b8"/>
+
+                <!-- Status bar inside robot -->
+                <rect x="160" y="168" width="100" height="14" rx="7" fill="#1e293b"/>
+                <rect x="163" y="171" width="68" height="8" rx="4" fill="#22c55e"/>
+                <text x="210" y="210" text-anchor="middle" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">ROBOTICS READY</text>
+
+                <!-- Floating badges -->
+                <rect x="18" y="18" width="128" height="32" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.6"/>
+                <text x="82" y="39" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="12" font-weight="700">SENSORI &amp; 3D</text>
+
+                <rect x="274" y="18" width="128" height="32" rx="10" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.6"/>
+                <text x="338" y="39" text-anchor="middle" fill="#c084fc" font-family="Inter, sans-serif" font-size="12" font-weight="700">PYTHON &amp; WEB</text>
+
+                <rect x="125" y="258" width="170" height="34" rx="10" fill="#1e293b" stroke="#22c55e" stroke-opacity="0.6"/>
+                <text x="210" y="280" text-anchor="middle" fill="#4ade80" font-family="Inter, sans-serif" font-size="12" font-weight="700">LAVORO + UNIVERSITÀ</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cos'è e Perché sceglierlo -->
+    <section class="section" id="cos-e">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Cos'è l'Istituto Tecnico Tecnologico</span>
+          <h2>Una scuola pratica che ti apre tutte le porte</h2>
+          <p>
+            Il Tecnico Tecnologico unisce una solida cultura scientifico-tecnologica a tanta attività di laboratorio.
+            Non studi solo sui libri: <strong>progetti, costruisci, programmi e testi</strong> dispositivi reali.
+          </p>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="feature-card">
+            <div class="icon-box blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3>Tantissimo Laboratorio</h3>
+            <p>
+              Le materie di indirizzo vivono nei laboratori di <strong>Elettronica</strong>, <strong>Informatica</strong> e nel
+              <strong>FABLAB</strong> con stampanti 3D e taglio laser. Crei circuiti, software, robot, contenitori e meccanismi reali.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3>Lavoro, ITS o Università</h3>
+            <p>
+              Dopo il diploma puoi entrare subito in azienda (richieste in forte crescita per chi si impegna e raggiunge almeno <strong>75-80/100</strong>),
+              frequentare corsi biennali <strong>ITS</strong> o iscriverti a <strong>qualsiasi Università</strong> (soprattutto Ingegneria e Informatica).
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-box green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <h3>Inglese Tech &amp; Stage</h3>
+            <p>
+              L'inglese è fondamentale perché tutta la documentazione tecnologica sul web è in inglese.
+              Dal 3° anno svolgerai <strong>150 ore di Formazione Scuola-Lavoro</strong> (stage in aziende del territorio).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- I 2 Indirizzi -->
+    <section class="section section-alt" id="indirizzi">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Scegli il tuo percorso</span>
+          <h2>Due indirizzi, una passione: la Robotica</h2>
+          <p>
+            Entrambi gli indirizzi includono la <strong>specializzazione robotica</strong>: con microcontrollori, sensori,
+            bracci robotici, motorini e display. Cambia il punto di vista: più orientato all'<strong>hardware</strong> o al <strong>software</strong>!
+          </p>
+        </div>
+
+        <!-- Tab switcher for focused view + side-by-side comparison -->
+        <div class="track-tabs" role="tablist" aria-label="Esplora gli indirizzi di studio">
+          <button class="track-tab active" role="tab" aria-selected="true" data-track="all">Confronta Entrambi</button>
+          <button class="track-tab" role="tab" aria-selected="false" data-track="elettronica">Elettronica, Sensori e Robotica</button>
+          <button class="track-tab" role="tab" aria-selected="false" data-track="informatica">Informatica e Robotica</button>
+        </div>
+
+        <div class="tracks-grid" id="tracksGrid">
+          <!-- Elettronica -->
+          <article class="track-card track-elettronica" data-track-card="elettronica">
+            <div class="track-badge">Focus Hardware &amp; Automazione</div>
+            <h3>Elettronica, Sensori e Robotica</h3>
+            <p class="track-intro">
+              Per chi ama smontare, progettare circuiti, capire come funzionano i sensori e dare "vita fisica" a robot e macchine automatiche.
+            </p>
+
+            <div class="track-block">
+              <h4>Cosa impari a fare</h4>
+              <ul>
+                <li>Analizzare e progettare sistemi elettronici analogici, digitali e programmabili</li>
+                <li>Costruire automatismi e bracci robotici con microcontrollori, motori, sensori e display</li>
+                <li>Disegnare al computer (CAD) e realizzare componenti con la <strong>stampa 3D</strong></li>
+                <li>Integrare hardware e software per acquisizione dati e controlli di processo</li>
+              </ul>
+            </div>
+
+            <div class="track-block">
+              <h4>Materie chiave</h4>
+              <div class="chip-list">
+                <span class="chip">Fondamenti di scienze per l'elettronica (biennio)</span>
+                <span class="chip">Elettronica, Sensori e Robotica</span>
+                <span class="chip">Sistemi automatici e Stampa 3D</span>
+                <span class="chip">Tecnologie e progettazione elettronica</span>
+              </div>
+            </div>
+
+            <div class="track-block">
+              <h4>Dopo il diploma</h4>
+              <p class="small-note">
+                Perito o capo tecnico in aziende elettriche/elettroniche ed enti pubblici, libero professionista (previo tirocinio/esame),
+                docente tecnico-pratico, corsi <strong>ITS</strong>, oppure <strong>Università</strong> (ideale Ingegneria).
+              </p>
+            </div>
+          </article>
+
+          <!-- Informatica -->
+          <article class="track-card track-informatica" data-track-card="informatica">
+            <div class="track-badge purple">Focus Software, Reti &amp; AI</div>
+            <h3>Informatica e Robotica</h3>
+            <p class="track-intro">
+              Per chi ama scrivere codice, creare siti web e app, gestire reti di computer e programmare il "cervello" dei sistemi robotici.
+            </p>
+
+            <div class="track-block">
+              <h4>Cosa impari a fare</h4>
+              <ul>
+                <li>Programmare software, applicazioni Web, basi di dati e sistemi multimediali</li>
+                <li>Programmare sistemi robotici e reti per servizi locali e a distanza</li>
+                <li>Configurare e proteggere reti di computer e apparati di telecomunicazione</li>
+                <li>Gestire progetti informatici secondo gli standard aziendali e usare la stampa 3D</li>
+              </ul>
+            </div>
+
+            <div class="track-block">
+              <h4>Materie chiave</h4>
+              <div class="chip-list">
+                <span class="chip">Informatica e reti di comunicazione (biennio)</span>
+                <span class="chip">Informatica e Robotica</span>
+                <span class="chip">Sistemi e Reti</span>
+                <span class="chip">Progettazione Sistemi Informatici</span>
+                <span class="chip">Gestione Progetto e Impresa</span>
+              </div>
+            </div>
+
+            <div class="track-block">
+              <h4>Dopo il diploma</h4>
+              <p class="small-note">
+                Programmatore o Analista in Software House, sistemista ed esperto di reti in aziende ed enti pubblici,
+                consulente IT, docente tecnico-pratico, corsi <strong>ITS</strong>, oppure <strong>Università</strong> (Informatica e Ingegneria).
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mini Quiz Interattivo per Studenti delle Medie -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="quiz-wrapper">
+          <div class="quiz-header">
+            <span class="section-tag">Orientamento Interattivo</span>
+            <h2>Elettronica o Informatica? Scoprilo in 4 domande!</h2>
+            <p>Un gioco veloce per capire quale indirizzo rispecchia di più le tue passioni.</p>
+          </div>
+
+          <div class="quiz-box" id="quizBox">
+            <div class="quiz-progress">
+              <div class="quiz-progress-bar" id="quizProgressBar"></div>
+            </div>
+            <div id="quizContent">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Novità Riforma dei Tecnici -->
+    <section class="section section-alt" id="riforma">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Informazioni per Studenti e Genitori</span>
+          <h2>Le novità della Riforma dei Tecnici</h2>
+          <p>
+            Cosa cambia con il nuovo ordinamento e come il "Balducci" accompagna gli studenti nella scelta migliore.
+          </p>
+        </div>
+
+        <div class="riforma-grid">
+          <article class="riforma-card">
+            <span class="riforma-num">01</span>
+            <h3>Scelta dal 1° anno, ma con massima flessibilità</h3>
+            <p>
+              Non esiste più il biennio comune unico: al momento dell'iscrizione si sceglie già tra
+              <strong>Elettronica e robotica</strong> oppure <strong>Informatica e robotica</strong>.
+              <br /><strong>Ma niente paura!</strong> La nostra scuola garantisce la massima flessibilità e agevola il
+              <em>riorientamento</em> da un indirizzo all'altro se uno studente cambia idea.
+            </p>
+          </article>
+
+          <article class="riforma-card">
+            <span class="riforma-num">02</span>
+            <h3>Materie d'indirizzo già dal Biennio</h3>
+            <p>
+              Non devi aspettare il terzo anno per mettere le mani sulla tecnologia! Fin dalla prima ci sono le discipline
+              caratterizzanti: <strong>Fondamenti di scienze per l'elettronica</strong> (per Elettronica) e
+              <strong>Informatica e reti di comunicazione</strong> (per Informatica).
+            </p>
+          </article>
+
+          <article class="riforma-card">
+            <span class="riforma-num">03</span>
+            <h3>Scienze Sperimentali unitarie</h3>
+            <p>
+              Nel biennio di entrambi gli indirizzi le scienze sperimentali riuniscono in un'unica materia
+              <strong>fisica, biologia e chimica</strong>, al cui insegnamento possono collaborare più docenti specializzati.
+            </p>
+          </article>
+
+          <article class="riforma-card">
+            <span class="riforma-num">04</span>
+            <h3>Ore di potenziamento e legame col territorio</h3>
+            <p>
+              Nel secondo biennio e 5° anno una quota oraria è gestita dalla scuola (<strong>2h in 3ª, 2h in 4ª, 3h in 5ª</strong>)
+              per potenziare le materie di indirizzo o integrare il percorso con le aziende del territorio e gli ITS.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Laboratori & Progetti Speciali (FABLAB + Astro Pi) -->
+    <section class="section" id="progetti">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Oltre la lezione frontale</span>
+          <h2>I nostri Laboratori &amp; Progetti Speciali</h2>
+          <p>
+            Dal FabLab della scuola fino alla Stazione Spaziale Internazionale: ecco cosa puoi realizzare davvero al Balducci.
+          </p>
+        </div>
+
+        <div class="projects-layout">
+          <!-- FABLAB & Stampa 3D -->
+          <article class="project-panel">
+            <div class="project-badge">FABLAB · Stampa 3D &amp; Laser</div>
+            <h3>Progettazione 3D e Taglio Laser</h3>
+            <p>
+              Oltre ai laboratori di elettronica e informatica, l'istituto dispone di un <strong>FABLAB attrezzato con stampanti 3D e una macchina per il taglio laser</strong>.
+            </p>
+            <ul class="check-list">
+              <li>Crei oggetti solidi reali partendo da un modello digitale 3D</li>
+              <li>Costruisci i contenitori (case) su misura per le schede elettroniche</li>
+              <li>Realizzi ingranaggi, telai e meccanismi per i tuoi robot</li>
+              <li>Tagli con precisione laser componenti per prototipi e progetti</li>
+            </ul>
+          </article>
+
+          <!-- Robotica & Stage -->
+          <article class="project-panel">
+            <div class="project-badge green">Robotica &amp; Aziende</div>
+            <h3>Sistemi Robotici &amp; 150 ore di Stage</h3>
+            <p>
+              Costruisci veri sistemi automatici-robotici combinando meccanica, elettronica e programmazione, fino ad arrivare in azienda dal 3° anno.
+            </p>
+            <ul class="check-list">
+              <li>Microcontrollori (piccoli computer programmabili) e sensori ambientali</li>
+              <li>Bracci robotici, motorini di precisione e display interattivi</li>
+              <li><strong>150 ore di Formazione Scuola-Lavoro</strong> nel triennio</li>
+              <li>Forte richiesta di diplomati da parte delle aziende del territorio</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Astro Pi Featured Banner -->
+        <div class="astropi-showcase">
+          <div class="astropi-info">
+            <div class="pill-row">
+              <span class="pill pill-space">ESA · Raspberry Pi Foundation</span>
+              <span class="pill pill-outline-dark">Progetto Informatico</span>
+            </div>
+            <h3>The European Astro Pi Challenge: il tuo codice Python sulla ISS!</h3>
+            <p>
+              Con <strong>Astro Pi</strong> gli studenti possono scrivere programmi in <strong>Python</strong> che vengono verificati dal
+              <em>Mission Control</em> e inviati davvero a bordo della <strong>Stazione Spaziale Internazionale (ISS)</strong>, su due computer
+              Raspberry Pi 4 dotati di fotocamera e <em>Sense HAT V2</em> (giroscopio, magnetometro, accelerometro, luce, colore, temperatura e umidità).
+            </p>
+
+            <div class="astropi-missions">
+              <div class="mission-card">
+                <div class="mission-meta">1 ora · Principianti</div>
+                <h4>Mission Zero</h4>
+                <p>
+                  Scrivi un programma per mostrare un'<strong>immagine o un messaggio personalizzato sulla matrice LED</strong> agli astronauti a bordo della ISS!
+                </p>
+              </div>
+              <div class="mission-card">
+                <div class="mission-meta">2–6 ore · Avanzato</div>
+                <h4>Mission Space Lab</h4>
+                <p>
+                  Il tuo codice Python gira in autonomia per <strong>10 minuti nello spazio</strong> raccogliendo dati reali con i sensori o scattando foto della Terra (es. vegetazione, alghe, campo magnetico, nuvole).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 8x8 Sense HAT LED Simulator -->
+          <div class="astropi-sim" aria-label="Simulatore interattivo matrice LED Astro Pi">
+            <div class="sim-header">
+              <span>Simulatore Sense HAT 8×8 (Mission Zero)</span>
+              <small>Clicca i LED o scegli un preset!</small>
+            </div>
+            <div class="led-matrix" id="ledMatrix" role="grid" aria-label="Matrice LED 8 per 8 interattiva"></div>
+            <div class="sim-controls">
+              <button type="button" class="sim-btn active" data-preset="rocket">Razzo</button>
+              <button type="button" class="sim-btn" data-preset="heart">Cuore</button>
+              <button type="button" class="sim-btn" data-preset="robot">Robot</button>
+              <button type="button" class="sim-btn" data-preset="clear">Pulisci</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quadri Orari & Materie -->
+    <section class="section section-alt" id="quadri-orari">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Piano di Studi</span>
+          <h2>Materie e Quadri Orari Settimanali</h2>
+          <p>
+            Esplora le discipline e le ore settimanali previste per ogni anno del percorso tecnologico.
+          </p>
+        </div>
+
+        <div class="notice-banner" role="note">
+          <strong>Nota sulla Riforma:</strong> I quadri orari qui sotto riflettono l'impianto attuale del sito d'istituto.
+          In attesa della pubblicazione dei quadri orari definitivi della riforma da parte del Ministero, la ripartizione di alcune singole discipline
+          (contrassegnate da <strong>*</strong>) rappresenta un'ipotesi ragionevole conforme al monte ore complessivo ministeriale.
+        </div>
+
+        <div class="schedule-tabs" role="tablist" aria-label="Seleziona il quadro orario">
+          <button class="schedule-tab active" role="tab" aria-selected="true" data-schedule="biennio">Biennio (1ª e 2ª)</button>
+          <button class="schedule-tab" role="tab" aria-selected="false" data-schedule="triennio-ele">Triennio Elettronica (3ª–5ª)</button>
+          <button class="schedule-tab" role="tab" aria-selected="false" data-schedule="triennio-inf">Triennio Informatica (3ª–5ª)</button>
+        </div>
+
+        <div class="table-card">
+          <!-- Biennio -->
+          <div class="schedule-panel active" data-schedule-panel="biennio">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Discipline Biennio (Orientamento Tecnologico)</th>
+                    <th>1ª</th>
+                    <th>2ª</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Lingua e Letteratura Italiana</td><td>4</td><td>4</td></tr>
+                  <tr><td>Lingua Inglese</td><td>3</td><td>3</td></tr>
+                  <tr><td>Storia, Cittadinanza e Costituzione</td><td>2</td><td>2</td></tr>
+                  <tr><td>Geografia generale ed economica</td><td>1</td><td>–</td></tr>
+                  <tr><td>Matematica</td><td>4</td><td>4</td></tr>
+                  <tr><td>Diritto ed Economia</td><td>2</td><td>2</td></tr>
+                  <tr><td>Scienze integrate (Scienze della Terra e Biologia)*</td><td>2</td><td>2</td></tr>
+                  <tr><td>Scienze integrate (Fisica)*</td><td>3</td><td>3</td></tr>
+                  <tr><td>Scienze integrate (Chimica)*</td><td>3</td><td>3</td></tr>
+                  <tr><td>Tecnologie e Tecniche di Rappresentazione Grafica</td><td>3</td><td>3</td></tr>
+                  <tr class="highlight-row"><td>Tecnologie Informatiche e Robotiche / Informatica e reti*</td><td>3</td><td>–</td></tr>
+                  <tr class="highlight-row"><td>Scienze, Tecnologie Applicate e Robotica / Fond. Elettronica*</td><td>–</td><td>3</td></tr>
+                  <tr><td>Scienze Motorie e Sportive</td><td>2</td><td>2</td></tr>
+                  <tr><td>Religione / Attività alternativa</td><td>1</td><td>1</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th>Totale ore settimanali</th>
+                    <th>33</th>
+                    <th>32</th>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <p class="table-footnote">
+              * Con la riforma, nel biennio le scienze sperimentali (fisica, biologia, chimica) diventano unitarie e le materie caratterizzanti
+              (<em>Fondamenti di scienze per l'elettronica</em> / <em>Informatica e reti di comunicazione</em>) partono subito dal 1° anno in base all'indirizzo scelto.
+            </p>
+          </div>
+
+          <!-- Triennio Elettronica -->
+          <div class="schedule-panel" data-schedule-panel="triennio-ele">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Discipline Triennio — Elettronica, Sensori e Robotica</th>
+                    <th>3ª</th>
+                    <th>4ª</th>
+                    <th>5ª</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Lingua e Letteratura Italiana</td><td>4</td><td>4</td><td>4</td></tr>
+                  <tr><td>Lingua Inglese</td><td>3</td><td>3</td><td>3</td></tr>
+                  <tr><td>Storia</td><td>2</td><td>2</td><td>2</td></tr>
+                  <tr><td>Matematica e complementi di matematica</td><td>4</td><td>4</td><td>–</td></tr>
+                  <tr><td>Matematica</td><td>–</td><td>–</td><td>3</td></tr>
+                  <tr><td>Scienze Motorie e Sportive</td><td>2</td><td>2</td><td>2</td></tr>
+                  <tr><td>Religione / Attività alternativa</td><td>1</td><td>1</td><td>1</td></tr>
+                  <tr class="highlight-row"><td>Elettronica, Sensori e Robotica*</td><td>7</td><td>6</td><td>6</td></tr>
+                  <tr class="highlight-row"><td>Sistemi automatici e Stampa 3D*</td><td>4</td><td>5</td><td>5</td></tr>
+                  <tr class="highlight-row"><td>Tecnologie e progettazione di sistemi elettronici e robotici*</td><td>5</td><td>5</td><td>6</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th>Totale ore settimanali (incl. quota scuola: +2h / +2h / +3h)</th>
+                    <th>32</th>
+                    <th>32</th>
+                    <th>32</th>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </div>
+
+          <!-- Triennio Informatica -->
+          <div class="schedule-panel" data-schedule-panel="triennio-inf">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Discipline Triennio — Informatica e Robotica</th>
+                    <th>3ª</th>
+                    <th>4ª</th>
+                    <th>5ª</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Lingua e Letteratura Italiana</td><td>4</td><td>4</td><td>4</td></tr>
+                  <tr><td>Lingua Inglese</td><td>3</td><td>3</td><td>3</td></tr>
+                  <tr><td>Storia, Cittadinanza e Costituzione</td><td>2</td><td>2</td><td>2</td></tr>
+                  <tr><td>Matematica</td><td>3</td><td>3</td><td>3</td></tr>
+                  <tr><td>Complementi di Matematica</td><td>1</td><td>1</td><td>–</td></tr>
+                  <tr><td>Scienze Motorie</td><td>2</td><td>2</td><td>2</td></tr>
+                  <tr><td>Religione / Attività alternativa</td><td>1</td><td>1</td><td>1</td></tr>
+                  <tr class="highlight-row"><td>Informatica e Robotica*</td><td>6</td><td>6</td><td>6</td></tr>
+                  <tr class="highlight-row"><td>Sistemi e Reti*</td><td>4</td><td>4</td><td>4</td></tr>
+                  <tr class="highlight-row"><td>Tecnologie e Progettazione di Sistemi Informatici e Robotici*</td><td>3</td><td>3</td><td>4</td></tr>
+                  <tr class="highlight-row"><td>Elettronica e Telecomunicazioni per la Robotica*</td><td>3</td><td>3</td><td>–</td></tr>
+                  <tr class="highlight-row"><td>Gestione Progetto, Organizzazione d'Impresa*</td><td>–</td><td>–</td><td>3</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th>Totale ore settimanali (incl. quota scuola: +2h / +2h / +3h)</th>
+                    <th>32</th>
+                    <th>32</th>
+                    <th>32</th>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Come Iscriversi & Contatti -->
+    <section class="section" id="iscrizioni">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="enrollment-card">
+            <span class="section-tag">Passaggio alle Superiori</span>
+            <h2>Come ci si iscrive?</h2>
+            <p>
+              Dopo aver completato la Scuola Media (Secondaria di I grado), l'iscrizione avviene esclusivamente online tramite la piattaforma del Ministero.
+            </p>
+            <ol class="steps-list">
+              <li>
+                <strong>Accedi al portale ministeriale</strong>
+                <span>Collegati a <code>istruzione.it/iscrizionionline</code> nella finestra indicata dalla circolare annuale.</span>
+              </li>
+              <li>
+                <strong>Inserisci il Codice Meccanografico</strong>
+                <span>Seleziona l'I.I.S. "Ernesto Balducci" con codice <code>FIIS00800G</code>.</span>
+              </li>
+              <li>
+                <strong>Scegli l'indirizzo Tecnico Tecnologico</strong>
+                <span>Indica <em>Elettronica, sensori e robotica</em> oppure <em>Informatica e robotica</em> (ricordando che la scuola agevola il riorientamento).</span>
+              </li>
+            </ol>
+            <a href="https://www.istruzione.it/iscrizionionline" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Vai a Iscrizioni Online &nearr;
+            </a>
+          </div>
+
+          <div class="info-card">
+            <h3>I.I.S. "Ernesto Balducci"</h3>
+            <p class="subtitle">Sede Centrale — Pontassieve (FI)</p>
+
+            <dl class="contact-list">
+              <div>
+                <dt>Indirizzo</dt>
+                <dd>Via Aretina, 78a — 50065 Pontassieve (FI)</dd>
+              </div>
+              <div>
+                <dt>Telefono</dt>
+                <dd><a href="tel:0558316806">055 8316806</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:FIIS00800G@istruzione.it">FIIS00800G@istruzione.it</a></dd>
+              </div>
+              <div>
+                <dt>PEC</dt>
+                <dd>FIIS00800G@pec.istruzione.it</dd>
+              </div>
+              <div>
+                <dt>Orario Edificio</dt>
+                <dd>Generalmente aperto dalle 07:30 alle 17:30</dd>
+              </div>
+              <div>
+                <dt>Segreteria al pubblico</dt>
+                <dd>Lun–Sab 11:00–13:00 · Giovedì anche 14:00–17:00</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>I.I.S. "Ernesto Balducci" — Pontassieve (FI)</strong>
+        <p>Presentazione Open Day · Istituto Tecnico Tecnologico (Elettronica e Robotica / Informatica e Robotica)</p>
+      </div>
+      <div class="footer-meta">
+        <span>Codice Meccanografico: FIIS00800G</span>
+        <a href="#top">Torna su &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
